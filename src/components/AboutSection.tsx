@@ -13,10 +13,15 @@ const AboutSection = () => (
       <div className="max-w-3xl mx-auto text-center mb-16">
         <p className="text-primary font-semibold uppercase tracking-[0.2em] text-sm mb-3">Dlaczego warto</p>
         <h2 className="font-heading text-3xl md:text-5xl font-bold mb-6">
-          Zaufaj profesjonaliście
+          Poznaj SzefRolet
         </h2>
+        
         <p className="text-foreground/75 text-lg leading-relaxed">
-          Zajmuję się sprzedażą i montażem stolarki otworowej. Oferuję kompleksową obsługę — od bezpłatnego pomiaru i doradztwa, przez dostawę, aż po profesjonalny montaż i serwis.
+          SzefRolet to firma z Babiaka specjalizująca się w sprzedaży,
+          montażu i serwisie stolarki otworowej oraz osłon okiennych.
+          Oferuję kompleksową obsługę – od bezpłatnego pomiaru
+          i doradztwa, przez indywidualną wycenę i dostawę,
+          aż po profesjonalny montaż i serwis.
         </p>
       </div>
 
