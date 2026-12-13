@@ -24,7 +24,9 @@ const HeroSection = () => (
           Okna, drzwi i rolety <span className="text-primary">na miarę</span> Twoich potrzeb
         </h1>
         <p className="text-foreground/80 text-lg md:text-xl leading-relaxed mb-10 max-w-xl font-light">
-          Kompleksowe rozwiązania dla otworów okiennych i drzwiowych. Profesjonalny montaż, najwyższa jakość materiałów i indywidualne podejście.
+          SzefRolet – sprzedaż, montaż i serwis okien, drzwi,
+          rolet, plis oraz moskitier. Profesjonalna obsługa
+          klientów z Babiaka, Koła i okolic.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <a
